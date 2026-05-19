@@ -21,6 +21,9 @@
 - Q: Clarification: Data Filtering & Extraction Schemas → A: Enforce Go/No-Go Gateway to skip mismatched criteria ('Skipped_Unmatched_Criteria') before tailoring. Extract structured JSON (Title, Company, Description, Salary, Location Type).
 - Q: Clarification: Interactive Workflow & State Changes → A: Trigger desktop alert instantly upon `intercept.txt` read and clear it. Provide CLI CRM (`--update`) to transition job states ('Tailored', 'Applied', 'Archived').
 - Q: Clarification: Performance & Resource Sandboxing → A: Cap local inference loops to 50% max hardware threads. Enforce 2-second throttling delays for outbound Google Drive API deliveries.
+- Q: Clarification: External Dependency & Authentication Contracts → A: Validate Firecrawl token health before ingestion, logging 'Auth_Token_Expired' if failed. Use headless OAuth2 refresh-token for Google Drive uploads without browser prompts.
+- Q: Clarification: Network & Local State Accordance → A: Execute 5-tier network ping loop on login, deferring to 'Pending_Network' if offline. SQLite must use a 5000ms busy timeout to handle concurrent CLI tracking.
+- Q: Clarification: Architectural Boundaries & Tradeoffs → A: Strictly isolate PII/Master Profile from external networks (Firecrawl restricted to outbound URLs). Enforce single-tenant desktop scope, explicitly preventing cloud database migrations.
 
 
 ## User Scenarios & Testing *(mandatory)*
@@ -132,6 +135,12 @@ The user wants a clean, actionable summary of the day's opportunities. At the en
 - **FR-022**: System MUST provide a `--update` CLI flag to list 'Tailored' jobs and allow state transitions to 'Applied' or 'Archived'.
 - **FR-023**: System MUST cap background local inference thread utilization at a maximum ceiling of 50% of available hardware capacity.
 - **FR-024**: System MUST execute sequential loops with 2-second throttling delays for all outbound Google Drive API deliveries to batch the daily digest.
+- **FR-025**: System MUST validate Firecrawl API token health before execution and halt with an 'Auth_Token_Expired' status if unauthorized.
+- **FR-026**: System MUST utilize a headless OAuth2 refresh-token architecture for Google Drive API uploads to prevent interactive browser prompts.
+- **FR-027**: System MUST perform a 5-tier network ping loop at 10-second intervals upon OS login, deferring execution to 'Pending_Network' if offline.
+- **FR-028**: System MUST configure the SQLite connection with a mandatory 5000ms busy timeout parameter to resolve read/write concurrency.
+- **FR-029**: System MUST absolutely isolate all master profile data and generated PII from external networks, restricting cloud usage to public URL ingestion.
+- **FR-030**: System MUST enforce a single-tenant, file-based desktop architecture, preventing multi-tenant cloud database migrations.
 
 
 ### Key Entities
