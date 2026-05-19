@@ -18,6 +18,9 @@
 - Q: Edge Case: Missed Scheduled Runs → A: Enforce "Catch-Up" execution pattern using `last_run_date` in SQLite to trigger workflow immediately upon next login.
 - Q: Clarification: AI Inference Reference Assets → A: System must strictly use `master_profile.json` (factual schema), `writing_style_guide.md` (tone anchor), and `summary_benchmarks.md` (few-shot templates) for local AI tailoring.
 - Q: Clarification: Validation Gateway → A: Upfront boot verification must validate presence and schema of all three local reference files, halting and emailing a diagnostic alert if validation fails.
+- Q: Clarification: Data Filtering & Extraction Schemas → A: Enforce Go/No-Go Gateway to skip mismatched criteria ('Skipped_Unmatched_Criteria') before tailoring. Extract structured JSON (Title, Company, Description, Salary, Location Type).
+- Q: Clarification: Interactive Workflow & State Changes → A: Trigger desktop alert instantly upon `intercept.txt` read and clear it. Provide CLI CRM (`--update`) to transition job states ('Tailored', 'Applied', 'Archived').
+- Q: Clarification: Performance & Resource Sandboxing → A: Cap local inference loops to 50% max hardware threads. Enforce 2-second throttling delays for outbound Google Drive API deliveries.
 
 
 ## User Scenarios & Testing *(mandatory)*
@@ -123,6 +126,12 @@ The user wants a clean, actionable summary of the day's opportunities. At the en
 - **FR-016**: System MUST exclusively use `master_profile.json` for all factual career data to prevent fabrication.
 - **FR-017**: System MUST inject `writing_style_guide.md` into the AI context to enforce tone, voice, and markdown formatting.
 - **FR-018**: System MUST utilize `summary_benchmarks.md` as structural templates for generating professional summaries.
+- **FR-019**: System MUST execute a Go/No-Go compatibility scan and flag incompatible jobs as 'Skipped_Unmatched_Criteria' without tailoring.
+- **FR-020**: System MUST extract structured JSON from job boards including Title, Company, Description, Salary, and Location Type.
+- **FR-021**: System MUST trigger an OS-level desktop alert and immediately clear `intercept.txt` upon successful system read.
+- **FR-022**: System MUST provide a `--update` CLI flag to list 'Tailored' jobs and allow state transitions to 'Applied' or 'Archived'.
+- **FR-023**: System MUST cap background local inference thread utilization at a maximum ceiling of 50% of available hardware capacity.
+- **FR-024**: System MUST execute sequential loops with 2-second throttling delays for all outbound Google Drive API deliveries to batch the daily digest.
 
 
 ### Key Entities
