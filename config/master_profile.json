@@ -1,0 +1,49 @@
+{
+    "personal_info": {
+        "full_name": "Benjamin Sanchez Zebadua",
+        "location": "Ottawa, Canada",
+        "contact": {
+            "email": "string",
+            "linkedin": "string"
+        }
+    },
+    "core_credentials": {
+        "certifications": [
+            "Investment Funds in Canada (IFC)",
+            "string"
+        ],
+        "education": [
+            {
+                "degree": "Postgraduate in Financial Planning and Wealth Management",
+                "institution": "string"
+            }
+        ]
+    },
+    "technical_skills": {
+        "languages": [
+            "Python",
+            "string"
+        ],
+        "frameworks": [
+            "Docker",
+            "SQLite",
+            "string"
+        ],
+        "domains": [
+            "Banking Front-End Development",
+            "FinTech Architecture",
+            "AI Automation"
+        ]
+    },
+    "professional_experience": [
+        {
+            "company": "string",
+            "role": "Financial Risk & Advisory Analyst Intern",
+            "duration": "January 2026 - April 2026",
+            "metrics_and_highlights": [
+                "Bullet point 1 detailing specific cross-functional leadership or technical delivery",
+                "Bullet point 2 with clear quantifiable impacts"
+            ]
+        }
+    ]
+}

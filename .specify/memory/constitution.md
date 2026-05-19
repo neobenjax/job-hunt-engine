@@ -1,50 +1,41 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version: [New Template] -> 1.0.0
+- Modified Principles:
+  - Added: Principle 1 (Data Privacy & Isolation)
+  - Added: Principle 2 (Pragmatic Hybrid Computing)
+  - Added: Principle 3 (Cost-Controlled Operation)
+  - Added: Principle 4 (Multi-Platform Deduplication)
+  - Added: Principle 5 (Station Responsiveness)
+- Added Sections: N/A
+- Removed Sections: [SECTION_2_NAME], [SECTION_3_NAME] (Template placeholders replaced by precise principles)
+- Templates requiring updates: 
+  - .specify/templates/plan-template.md (⚠ pending)
+  - .specify/templates/spec-template.md (⚠ pending)
+  - .specify/templates/tasks-template.md (⚠ pending)
+- Follow-up TODOs: Align tasks.md and templates.
+-->
+# Job Hunt Engine Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Data Privacy & Isolation
+All sensitive data, master profiles, and application histories must reside exclusively on-device. Personally Identifiable Information (PII) must never be sent to third-party cloud LLMs.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Pragmatic Hybrid Computing
+Storage and inference are local-first (SQLite and local Ollama nodes). However, data ingestion is explicitly delegated to the hosted Firecrawl Cloud API to leverage its Fire-engine proxy networks and anti-bot evasion systems, eliminating local browser infrastructure maintenance.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Cost-Controlled Operation
+Processing runs at zero cost using local compute. Ingestion must operate strictly within the bounds of the Firecrawl API free tier (or low-cost tier if scaled manually), preventing unexpected recurring cloud bills.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Multi-Platform Deduplication
+The registry minimizes processing bloat by enforcing an immutable unique natural index on `SHA256(Lower(Company) + Lower(Job Title))` to prevent duplicate application pipelines. URL is excluded from the hash calculation to ensure perfect multi-platform deduplication.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Station Responsiveness
+Ollama inference loops must run under low OS-level process priorities (using nice values or process thread priority classes) to ensure the host workstation remains highly responsive for daily development workflows.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All Pull Requests and architectural reviews must verify compliance with these core principles. Any violation requires explicit justification and must be reviewed against the Cost-Controlled Operation and Data Privacy & Isolation constraints.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-05-19 | **Last Amended**: 2026-05-19
