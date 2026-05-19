@@ -1,0 +1,7 @@
+ollama
+firecrawl-py
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+schedule
+pytest
