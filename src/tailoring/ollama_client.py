@@ -26,13 +26,8 @@ def load_reference_assets():
         
     return style_guide, benchmarks
 
-def generate_tailored_document(job_description, master_profile, doc_type="resume"):
-    """
-    Implement Ollama integration without PII leaks.
-    doc_type: 'resume' or 'cover_letter'
-    """
-    client = Client(host='http://localhost:11434')
-    
+def prepare_tailoring_payload(job_description, master_profile, doc_type="resume"):
+    """Assemble prompt messages and model configurations."""
     style_guide, benchmarks = load_reference_assets()
     num_ctx = 4096
     num_thread = get_thread_limit()
@@ -55,6 +50,19 @@ def generate_tailored_document(job_description, master_profile, doc_type="resume
         user_prompt = (
             f"Generate a tailored cover letter for this job description:\n{job_description}\n"
         )
+        
+    return system_prompt, user_prompt, num_ctx, num_thread
+
+def generate_tailored_document(job_description, master_profile, doc_type="resume"):
+    """
+    Implement Ollama integration without PII leaks.
+    doc_type: 'resume' or 'cover_letter'
+    """
+    client = Client(host='http://localhost:11434')
+    
+    system_prompt, user_prompt, num_ctx, num_thread = prepare_tailoring_payload(
+        job_description, master_profile, doc_type
+    )
         
     logger.info(f"Generating {doc_type} using local Ollama (capping at {num_thread} threads)...")
     

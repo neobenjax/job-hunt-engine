@@ -25,7 +25,7 @@
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize the sandbox scratch directories: create `data/sandbox/` and add standard placeholder `data/sandbox/scratch_job.txt`
+- [x] T001 Initialize the sandbox scratch directories: create `data/sandbox/` and add standard placeholder `data/sandbox/scratch_job.txt`
 
 ---
 
@@ -35,9 +35,9 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T002 Refactor `src/tailoring/ollama_client.py` to extract prompt compilation and configuration (e.g., creating `prepare_tailoring_payload`) from inference execution
-- [ ] T003 [P] Add unit tests in `tests/unit/test_ollama_client_refactor.py` to verify the refactored prompt compiler matches original prompt outputs
-- [ ] T004 Ensure `psutil` and `ollama` python libraries are verified inside the environment's `requirements.txt` file
+- [x] T002 Refactor `src/tailoring/ollama_client.py` to extract prompt compilation and configuration (e.g., creating `prepare_tailoring_payload`) from inference execution
+- [x] T003 [P] Add unit tests in `tests/test_ollama_client_refactor.py` to verify the refactored prompt compiler matches original prompt outputs
+- [x] T004 Ensure `psutil` and `ollama` python libraries are verified inside the environment's `requirements.txt` file
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel/sequence
 
@@ -51,14 +51,14 @@
 
 ### Tests for User Story 1
 
-- [ ] T005 [P] [US1] Create integration test in `tests/integration/test_sandbox_harness_us1.py` with mocked Ollama calls to verify correct loading, error toast dispatching, and output file writing
+- [x] T005 [P] [US1] Create integration test in `tests/test_sandbox_harness_us1.py` with mocked Ollama calls to verify correct loading, error toast dispatching, and output file writing
 
 ### Implementation for User Story 1
 
-- [ ] T006 [P] [US1] Create CLI entrypoint file `src/cli/sandbox_harness.py` with standard `argparse` arguments (`--type`, `--model`, `--input`, `--output`)
-- [ ] T007 [US1] Implement input loading in `src/cli/sandbox_harness.py`: Read job description from `--input` (default `data/sandbox/scratch_job.txt`) and load master profile/reference files
-- [ ] T008 [US1] Add error validation in `src/cli/sandbox_harness.py`: Trigger native Windows toast notifications via PowerShell `show_toast` (imported from `src/core/orchestrator.py`) if input file is missing or reference assets are corrupt/missing
-- [ ] T009 [US1] Implement local Ollama API execution in `src/cli/sandbox_harness.py`: Assemble system/user messages using extracted functions from `src/tailoring/ollama_client.py` and run basic synchronous chat generation
+- [x] T006 [P] [US1] Create CLI entrypoint file `src/cli/sandbox_harness.py` with standard `argparse` arguments (`--type`, `--model`, `--input`, `--output`)
+- [x] T007 [US1] Implement input loading in `src/cli/sandbox_harness.py`: Read job description from `--input` (default `data/sandbox/scratch_job.txt`) and load master profile/reference files
+- [x] T008 [US1] Add error validation in `src/cli/sandbox_harness.py`: Trigger native Windows toast notifications via PowerShell `show_toast` (imported from `src/core/orchestrator.py`) if input file is missing or reference assets are corrupt/missing
+- [x] T009 [US1] Implement local Ollama API execution in `src/cli/sandbox_harness.py`: Assemble system/user messages using extracted functions from `src/tailoring/ollama_client.py` and run basic synchronous chat generation
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -72,12 +72,12 @@
 
 ### Tests for User Story 2
 
-- [ ] T010 [P] [US2] Create unit test in `tests/unit/test_sandbox_streaming.py` to verify the chunk generator correctly writes to file and stdout
+- [x] T010 [P] [US2] Create unit test in `tests/test_sandbox_streaming.py` to verify the chunk generator correctly writes to file and stdout
 
 ### Implementation for User Story 2
 
-- [ ] T011 [US2] Update Ollama API call in `src/cli/sandbox_harness.py` to use `stream=True` and capture output chunk generator
-- [ ] T012 [US2] Implement stdout print + file write stream loop in `src/cli/sandbox_harness.py` to write chunks to console and concurrently write/flush them to `--output` (default `data/sandbox/sandbox_output.md`)
+- [x] T011 [US2] Update Ollama API call in `src/cli/sandbox_harness.py` to use `stream=True` and capture output chunk generator
+- [x] T012 [US2] Implement stdout print + file write stream loop in `src/cli/sandbox_harness.py` to write chunks to console and concurrently write/flush them to `--output` (default `data/sandbox/sandbox_output.md`)
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -91,12 +91,12 @@
 
 ### Tests for User Story 3
 
-- [ ] T013 [P] [US3] Create unit test in `tests/unit/test_sandbox_resources.py` to mock and verify CPU thread limit calculations and process priority switching
+- [x] T013 [P] [US3] Create unit test in `tests/test_sandbox_resources.py` to mock and verify CPU thread limit calculations and process priority switching
 
 ### Implementation for User Story 3
 
-- [ ] T014 [US3] Implement resource constraints in `src/cli/sandbox_harness.py`: Set thread count limit using `max(1, total_cores // 2)` and configure `num_thread` in Ollama options
-- [ ] T015 [US3] Implement OS priority lowering in `src/cli/sandbox_harness.py`: Lower python process priority to `BELOW_NORMAL_PRIORITY_CLASS` on Windows (or nice `10` on POSIX) using `psutil` during execution
+- [x] T014 [US3] Implement resource constraints in `src/cli/sandbox_harness.py`: Set thread count limit using `max(1, total_cores // 2)` and configure `num_thread` in Ollama options
+- [x] T015 [US3] Implement OS priority lowering in `src/cli/sandbox_harness.py`: Lower python process priority to `BELOW_NORMAL_PRIORITY_CLASS` on Windows (or nice `10` on POSIX) using `psutil` during execution
 
 **Checkpoint**: All user stories should now be independently functional
 
@@ -106,9 +106,9 @@
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T016 Run linting and black formatting on all modified python files: `src/tailoring/ollama_client.py`, `src/cli/sandbox_harness.py`, and test files
-- [ ] T017 Run all unit and integration tests using `pytest` to verify no regressions and 100% test passing rate
-- [ ] T018 Execute manual verification steps as detailed in `specs/002-ollama-prompt-sandbox/quickstart.md`
+- [x] T016 Run linting and black formatting on all modified python files: `src/tailoring/ollama_client.py`, `src/cli/sandbox_harness.py`, and test files
+- [x] T017 Run all unit and integration tests using `pytest` to verify no regressions and 100% test passing rate
+- [x] T018 Execute manual verification steps as detailed in `specs/002-ollama-prompt-sandbox/quickstart.md`
 
 ---
 
