@@ -1,0 +1,20 @@
+{
+  "target_titles": [
+    "Software Developer",
+    "Front End Developer",
+    "Senior Software Developer",
+    "Senior Front End Developer",
+    "Full Stack Developer",
+    "AI Automation Engineer"
+  ],
+  "min_salary": 85000,
+  "allowed_locations": [
+    "Remote",
+    "Hybrid",
+    "On-site"
+  ],
+  "scan_urls": [
+    "https://oliverpeters.current.jobs/",
+    "https://weworkremotely.com/categories/remote-front-end-programming-jobs"
+  ]
+}

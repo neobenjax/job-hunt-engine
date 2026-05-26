@@ -58,6 +58,18 @@ def generate_tailored_document(job_description, master_profile, doc_type="resume
         
     logger.info(f"Generating {doc_type} using local Ollama (capping at {num_thread} threads)...")
     
+    # Lower process priority to BELOW_NORMAL_PRIORITY_CLASS on Windows per FR-008 / FR-023
+    p = psutil.Process(os.getpid())
+    try:
+        original_priority = p.nice()
+        if os.name == 'nt':
+            p.nice(psutil.BELOW_NORMAL_PRIORITY_CLASS)
+        else:
+            p.nice(10)  # Standard nice value for POSIX
+    except Exception as prio_err:
+        logger.warning(f"Could not lower process priority: {prio_err}")
+        original_priority = None
+
     try:
         response = client.chat(
             model='llama3',
@@ -74,3 +86,10 @@ def generate_tailored_document(job_description, master_profile, doc_type="resume
     except Exception as e:
         logger.error(f"Ollama inference failed: {e}")
         return None
+    finally:
+        if original_priority is not None:
+            try:
+                p.nice(original_priority)
+            except Exception as prio_err:
+                logger.warning(f"Could not restore process priority: {prio_err}")
+

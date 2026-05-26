@@ -14,3 +14,9 @@ Thumbs.db
 .env.*
 *.log
 intercept_errors.log
+data/
+*.db
+*.db-journal
+config/credentials.json
+config/token.json
+

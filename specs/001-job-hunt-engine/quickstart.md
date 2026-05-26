@@ -17,19 +17,46 @@
    ```
 
 2. **Configuration**
-   Ensure `config/master_profile.json`, `config/writing_style_guide.md`, and `config/summary_benchmarks.md` exist and are valid.
+   Ensure the following configuration assets exist and are valid:
+   - `config/master_profile.json` (Your personal background/work details)
+   - `config/writing_style_guide.md` (Formatting and tone anchor)
+   - `config/summary_benchmarks.md` (Personal summary few-shot templates)
+   - `config/search_criteria.json` (Your target job titles, salary floor, location type preferences, and search URLs)
+   
+   Configure API Credentials:
+   - Create a `.env` file in the project root containing your Firecrawl API Key:
+     ```env
+     FIRECRAWL_API_KEY=your_key_here
+     ```
+   - Download your Desktop Application client secrets from Google Cloud Console, rename the file to `credentials.json`, and place it in the `config/` directory:
+     ```text
+     config/credentials.json
+     ```
+   - Pull the required local LLM in Ollama:
+     ```bash
+     ollama pull llama3
+     ```
 
 3. **Initialize Database**
    ```bash
-   python src/core/database.py --init
+   .\venv\Scripts\python.exe src/core/database.py --init
    ```
 
-4. **Run Daemon (Interactive/Testing)**
+4. **Run Daemon in Dry-Run Mode (Testing/Mock Mode)**
+   Verifies asset validation, criteria matching, local Ollama tailoring, and generates HTML logs locally without external API requirements:
    ```bash
-   python src/core/orchestrator.py --force-run
+   .\venv\Scripts\python.exe src/core/orchestrator.py --dry-run
    ```
 
-5. **CLI CRM Mode**
+5. **Run Daemon in Production Mode**
+   Performs live Firecrawl scans, local tailoring, Google Drive uploads, and dispatches the Gmail daily digest email:
    ```bash
-   python src/cli/crm.py --update
+   .\venv\Scripts\python.exe src/core/orchestrator.py --force-run
    ```
+
+6. **CLI CRM Mode**
+   Exposes interactive interface to transition job states ('Tailored' -> 'Applied' / 'Archived'):
+   ```bash
+   .\venv\Scripts\python.exe src/cli/crm.py --update
+   ```
+

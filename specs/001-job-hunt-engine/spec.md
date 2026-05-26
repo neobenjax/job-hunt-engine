@@ -25,6 +25,16 @@
 - Q: Clarification: Network & Local State Accordance → A: Execute 5-tier network ping loop on login, deferring to 'Pending_Network' if offline. SQLite must use a 5000ms busy timeout to handle concurrent CLI tracking.
 - Q: Clarification: Architectural Boundaries & Tradeoffs → A: Strictly isolate PII/Master Profile from external networks (Firecrawl restricted to outbound URLs). Enforce single-tenant desktop scope, explicitly preventing cloud database migrations.
 
+### Session 2026-05-26
+
+- Q: Search Criteria Configuration → A: Initialize `config/search_criteria.json` to handle query variables. The Go/No-Go Gateway inside `src/core/database.py` must run pre-filtering loops matching target job titles, a minimum salary floor, and allowed location type tags parsed from this config.
+- Q: Desktop Notifications → A: Avoid external libraries. Implement the Windows toast notifications inside `src/core/orchestrator.py` using a native, clean background PowerShell subprocess wrapper.
+- Q: Testing State & Dry-Run → A: Implement a dedicated `--dry-run` CLI execution mode flag. If cloud API keys or Google credentials are missing, route storage sync loops to a local `data/mock_drive/Job_Applications/YYYY-MM-DD` path and dump the compiled daily HTML digest string straight into `data/digest_email_debug.html`.
+- Q: AI Node Configuration → A: Confirm the local processing model configuration parameter as `llama3`.
+- Q: Google Drive Folder Structure → A: Job Applications folder should live inside a root folder called "Job Applications" and every daily folder should only have the date (e.g., `YYYY-MM-DD`).
+- Q: Email Markup & Dark Mode → A: Daily digest HTML email uses explicitly defined theme-resilient CSS and inline styling to ensure complete legibility independent of reader dark/light mode settings.
+
+
 
 ## User Scenarios & Testing *(mandatory)*
 

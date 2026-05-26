@@ -27,18 +27,24 @@ def extract_job_data(url, max_retries=3):
     
     for attempt in range(1, max_retries + 1):
         try:
-            response = app.scrape_url(url, params={
-                'formats': ['extract'],
-                'extract': {
+            response = app.v1.scrape_url(
+                url,
+                formats=['extract'],
+                extract={
                     'schema': schema
                 }
-            })
+            )
+
             
-            if response and 'extract' in response:
-                return response['extract']
+            if response:
+                if isinstance(response, dict):
+                    return response.get('extract')
+                else:
+                    return getattr(response, 'extract', None)
                 
             logger.error("Extraction failed: Schema not satisfied.")
             return None
+
             
         except Exception as e:
             error_str = str(e).lower()
