@@ -24,9 +24,9 @@
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Verify and setup Streamlit Python environment in requirements.txt
-- [ ] T002 Create application directories at src/ui/
-- [ ] T003 [P] Initialize base Streamlit entry point at src/ui/control_center.py
+- [x] T001 Verify and setup Streamlit Python environment in requirements.txt
+- [x] T002 Create application directories at src/ui/
+- [x] T003 [P] Initialize base Streamlit entry point at src/ui/control_center.py
 
 ---
 
@@ -36,9 +36,9 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T004 Implement native data folder and file initialization logic in src/ui/control_center.py
-- [ ] T005 [P] Create non-blocking subprocess pipeline runner in src/ui/control_center.py
-- [ ] T006 Configure main page metadata and layout structure in src/ui/control_center.py
+- [x] T004 Implement native data folder and file initialization logic in src/ui/control_center.py
+- [x] T005 [P] Create non-blocking subprocess pipeline runner in src/ui/control_center.py
+- [x] T006 Configure main page metadata and layout structure in src/ui/control_center.py
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -52,11 +52,11 @@
 
 ### Implementation for User Story 1
 
-- [ ] T007 [US1] Implement job URL text input and protocol validation in src/ui/control_center.py
-- [ ] T008 [US1] Implement URL formatting and append logic to data/intercept.txt in src/ui/control_center.py
-- [ ] T009 [US1] Implement orchestrator execution trigger button in src/ui/control_center.py
-- [ ] T010 [US1] Integrate orchestrator subprocess execution tracking and loading states in src/ui/control_center.py
-- [ ] T011 [US1] Implement real-time stdout logs streaming UI container in src/ui/control_center.py
+- [x] T007 [US1] Implement job URL text input and protocol validation in src/ui/control_center.py
+- [x] T008 [US1] Implement URL formatting and append logic to data/intercept.txt in src/ui/control_center.py
+- [x] T009 [US1] Implement orchestrator execution trigger button in src/ui/control_center.py
+- [x] T010 [US1] Integrate orchestrator subprocess execution tracking and loading states in src/ui/control_center.py
+- [x] T011 [US1] Implement real-time stdout logs streaming UI container in src/ui/control_center.py
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -70,10 +70,10 @@
 
 ### Implementation for User Story 2
 
-- [ ] T012 [P] [US2] Implement bi-directional text area synced with data/sandbox/scratch_job.txt in src/ui/control_center.py
-- [ ] T013 [US2] Implement document type dropdown and harness run trigger button in src/ui/control_center.py
-- [ ] T014 [US2] Implement sandbox output viewer with raw and rendered toggle views for data/sandbox/sandbox_output.md in src/ui/control_center.py
-- [ ] T015 [US2] Implement reset button to clear session state and wipe files in src/ui/control_center.py
+- [x] T012 [P] [US2] Implement bi-directional text area synced with data/sandbox/scratch_job.txt in src/ui/control_center.py
+- [x] T013 [US2] Implement document type dropdown and harness run trigger button in src/ui/control_center.py
+- [x] T014 [US2] Implement sandbox output viewer with raw and rendered toggle views for data/sandbox/sandbox_output.md in src/ui/control_center.py
+- [x] T015 [US2] Implement reset button to clear session state and wipe files in src/ui/control_center.py
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -83,9 +83,9 @@
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T016 [P] Add polish, modern design styling, and error handling banners in src/ui/control_center.py
-- [ ] T017 [P] Update feature documentation and quickstart instructions in specs/003-streamlit-control-center/quickstart.md
-- [ ] T018 Execute validation of all scenarios in specs/003-streamlit-control-center/quickstart.md
+- [x] T016 [P] Add polish, modern design styling, and error handling banners in src/ui/control_center.py
+- [x] T017 [P] Update feature documentation and quickstart instructions in specs/003-streamlit-control-center/quickstart.md
+- [x] T018 Execute validation of all scenarios in specs/003-streamlit-control-center/quickstart.md
 
 ---
 

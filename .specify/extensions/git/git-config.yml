@@ -49,8 +49,8 @@ auto_commit:
     enabled: false
     message: "[Spec Kit] Add tasks"
   after_implement:
-    enabled: false
-    message: "[Spec Kit] Implementation progress"
+    enabled: true
+    message: "feat(ui): implement Streamlit Control Center UI with thread-safe process runner, styling fixes, and state sync"
   after_checklist:
     enabled: false
     message: "[Spec Kit] Add checklist"

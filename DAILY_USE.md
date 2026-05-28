@@ -84,3 +84,21 @@ To configure the daemon to launch silently in the background on system boot:
   ```powershell
   Stop-Process -Name "python"
   ```
+
+---
+
+## 4. Streamlit Control Center UI (Recommended)
+
+For a premium, browser-based graphical interface to manage your daily workflow without using the command line:
+
+### Running the Control Center
+Activate your virtual environment and start the Streamlit application:
+```powershell
+python -m streamlit run src/ui/control_center.py --browser.gatherUsageStats false
+```
+The application will launch on `http://localhost:8501` and automatically open in your default browser.
+
+### Key UI Features
+* **Intercept Manager**: Add job URLs (validated automatically) to `data/intercept.txt` and trigger the Core Orchestrator daemon in a non-blocking background process with real-time log streaming.
+* **Sandbox Playground**: Bi-directional editor synced with `data/sandbox/scratch_job.txt` to test document generation (`src/cli/sandbox_harness.py`) with customizable Ollama models. Supports visual rendering toggles for the generated output document.
+
