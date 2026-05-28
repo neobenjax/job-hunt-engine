@@ -13,42 +13,48 @@
 "
 Benjamin Sanchez Zebadua
 Ottawa, ON | 416-729-8100 | hello@benjaminsz.com | https://benjaminsz.com
+
 PROFESSIONAL STATEMENT
-Financial Planning postgraduate and former Senior Software Developer at BBVA with 5+ years of experience in the banking sector. Expert in leveraging data-driven analysis, AI tools, and technical precision to optimize financial strategies and ESG-compliant portfolios. Native Spanish speaker dedicated to delivering high-accuracy financial solutions and tax-efficient planning for diverse client profiles.
+Senior Software Developer and IFC® Certified professional with 7+ years of experience in high-volume banking technology at BBVA Mexico and a robust background in FinTech. Solutions Architect in optimizing high-traffic system reliability, implementing autonomous AI automation and AI agent workflows, and coordinating cross-functional teams during complex legacy migrations. Motivated to bridge advanced big data software architectures with highly secure, client-focused and compliant financial system frameworks.
+
 EDUCATION
-Postgraduate Diploma: Financial Planning & Wealth Management | Lambton College Apr 2026 | Ottawa, ON
-B.Eng. Information and Communication Technologies | Universidad de Tecamac (2011) | Mexico
+Postgraduate in Financial Planning & Wealth Management 
+Lambton College, Ottawa, Ontario  (Sept 2024 - Apr 2026)
+B.Eng. Information and Communication Technologies 
+Universidad de Tecamac, State of Mexico (Sept 2007 - Aug 2011) 
+
 SKILLS AND CERTIFICATIONS
-Financial & Advisory: Tax-efficient investing, retirement fund estimation, estate liability planning, and mergers/acquisitions (LBOs).
-Technical & Analytical: Fundamental analysis, ESG risk/return profiling, AI-driven efficiency, and high-traffic data reliability.
-Software & Tools: Financial modeling, Advanced Excel, Python/AI integration, and digital infographic design.
-Certifications: Investment Funds in Canada (IFC).
+Technical Stacks & DevOps: Python, JavaScript, DevOps Pipelines, Docker, Version Control (Git), AI / LLM Frameworks.
+Architecture & Methodologies: Full-Stack Web Development, Data Reliability, High-Traffic Banking Systems, Agile / Scrum.
+Tools, Platforms & Credentials: Linear.app, WordPress Architecture, Figma, Advanced Excel, Certified ScrumMaster, IFC® Certified (Investment Funds in Canada Certification).
+
 PROFESSIONAL EXPERIENCE
-Financial Risk & Advisory Analyst Intern | Lambton College | Jan 2026 – Apr 2026
-Formulated strategic tax-minimization plans, evaluating the long-term financial impact of proposed strategies to achieve results with accuracy and precision.
-Analyzed pros and cons of market funds, treasury bills, and cash equivalents to customize investment proposals for short-term and long-term growth.
-Developed comprehensive retirement projections and estimations, ensuring liquidity maintenance and the consolidation of financial accounts.
-Conducted fundamental analysis on undervalued stocks, utilizing market trends to maximize growth potential for client portfolios.
-Collaborated on ESG-compliant investment strategies, evaluating financial and reputational impacts to ensure ethical goal alignment.
 Senior Software Developer | BBVA Mexico | Oct 2019 – Oct 2024
-Led the integration of AI tools to optimize coding efficiency, accelerating software implementation and significantly reducing manual errors.
-Spearheaded performance improvement initiatives, resulting in a 30% boost in application reliability and speed within high-traffic banking environments.
-Achieved consistently high results by establishing best practices and quality standards across the organization’s web development community.
-Collaborated with technical leaders to implement industry-aligned standards, reducing defect rates by 20% and enhancing overall application quality.
-Maintained accurate documentation and implemented new metrics for reliability, ensuring software functionality met evolving global banking requirements.
-LEADERSHIP
-General Support (Volunteer) | CN Cycle for CHEO | Ottawa, ON | May 2025
-Maintained event site integrity for 5,000+ participants by implementing waste diversion strategies, ensuring compliance with municipal environmental standards.
-Acted as a primary point of contact for stakeholders, providing real-time logistics and safety information to ensure a seamless experience for athletes and families.
-Setup Supervisor (Volunteer) | Mutchmor Elementary BOOK SALE | Ottawa, ON | March 2025
-Coordinated the physical layout and organization of the event space, including strategic inventory placement to ensure a streamlined flow for the main event.
-Supervised and trained a team of volunteers, providing clear instructions and delegating tasks to ensure setup was completed ahead of schedule.
-Optimized setup efficiency by implementing organized sorting systems, significantly reducing the time required to categorize materials for sale.
-ACADEMIC PROJECTS
-Competitor Market Strategy & Risk Analysis | Lambton College | 2025
-Outlined investment strategies to counter competitive threats through diversification and identified market weaknesses to leverage growth opportunities.
-Canadian Tax & Estate Planning Report | Lambton College | 2025
-Prepared a detailed analysis of retirement planning and estate liabilities, providing explicit documentation on tax-saving strategies.
+Led and coordinated 2–3 concurrent scrum teams (developers, UX designers, and platform engineers) through a critical infrastructure migration from native code to a unified "develop once, release twice" mobile architecture, safeguarding the experience of 2M+ active digital banking users.
+Spearheaded the organizational adoption of early-stage AI tools (GitHub Copilot), establishing customized proprietary technology documentation and delivering technical workshops that accelerated unit and end-to-end testing velocity by 25%.
+Architected performance-focused components that boosted application speed and reliability by 30% , implementing rigid quality standards that reduced production defect rates by 20% across high-traffic environments.
+Benjamin Sanchez Zebadua										Page 2
+
+Financial Risk & Advisory Analyst Intern | Lambton College | Jan 2026 – Apr 2026
+Engineered comprehensive corporate tax-optimization models utilizing Section 85 rollovers and LCGE structures, projecting a 5% reduction in effective tax rates and modeling $368,520 in cumulative wealth growth over a 10-year horizon.
+Pioneered a proprietary "60% Rule" risk framework that mathematically quantified abstract reputational exposure and network dependencies, introducing a robust stochastic decision-making tool to balance a 15% alternative portfolio trade-off.
+
+PROJECTS
+Personal Portfolio & Branding PWA | Next.js, Vercel, Cloudflare, GitHub Actions | Ongoing
+Architected and deployed a high-performance Progressive Web Application (PWA) using Server-Side Rendering (SSR) and Vibe Coding, integrating automated GitHub Actions pipelines with Vercel’s edge network for rapid production delivery.
+Engineered a server-side Markdown-to-HTML conversion pipeline to bypass heavy CMS overhead, incorporating Cloudflare protection, automated email routing, and a strict zero-cost infrastructure strategy.
+Autonomous Job-Hunt Engine & Daemon | Python, Ollama, SQLite, GCP API | Ongoing
+Developed a local background daemon following Spec-Driven Development (SDD) principles to automate the ingestion, scraping (via Firecrawl), and analysis of localized job postings.
+Integrated localized LLMs via Ollama to cross-reference posting data with a personal profile, automatically generating tailored resumes and cover letters based on programmatic matching criteria.
+Constructed an automated operational workflow using the SQLite database engine to manage posting lifecycles alongside Google Cloud APIs (Drive / Gmail) to deliver real-time application briefings.
+
+LEADERSHIP & VOLUNTEERING
+Cross-Functional Team Lead | Stealth Docs Inc. | April 2026 - Present 
+Orchestrated a zero-cost web migration strategy translating disjointed, multi-host architectures into a centralized, self-managed WordPress platform, utilizing custom AI scraping tools to eliminate all 301 redirection errors.
+Designed and deployed a continuous DevOps pipeline integrating GitHub version control with platform architecture, successfully decoupling core theme modifications from structural database schemas.
+Route Captain | CN Cycle for CHEO | Ottawa, ON | May 2026 
+Supervised safe physical operations and route execution for 6,000+ participants, driving quick-response coordination of asset placement and real-time perimeter tracking alongside local event marshals.
+Empowered a team of field assistants with high situational awareness, delivering precise timeline directives, handling logistics distribution, and optimizing team energy to establish a highly resilient, self-regulating ecosystem.
 "
 ## 4. Reference Cover Letter Template
 "
